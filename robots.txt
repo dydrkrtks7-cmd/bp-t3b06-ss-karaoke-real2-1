@@ -2,4 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://sangam-karaoke-bar-note.go-hapjeong-club.xyz/sitemap.xml
+
 Sitemap: https://sangam-karaoke-bar-note.go-hapjeong-club.xyz/sitemap-pages.xml
